@@ -46,7 +46,9 @@ The only key each Current method needs to have is a `command` key.
 ## Tracker Method
 
 Each method has a `intervalHrs` and a `maxPlots` key.
+
 `intervalHrs` - Insert an entry into the database at this interval used for data plots.
+
 `maxPlots` - Max number of entries allowed in a table for a particular Tracker.
 
 `minimum` - Only needed for the messageMinimum Tracker. Specifies the minimum number of messages a member must make within an interval to be added into the database for data plots.
