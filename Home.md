@@ -1,1 +1,1 @@
-Welcome to the Discord.Stats wiki!
+Navigate via right sidebar
