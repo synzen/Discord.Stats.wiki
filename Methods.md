@@ -1,4 +1,8 @@
-Methods are what I call the different types of information that gets represented.
+Methods are what I call the different types of information that gets represented. For every method, you can get the data visualization by using its respective commands. You can further add parameters, if they are available, or a method for other actions. Parameters are specified by `-paramName=paramValue` after the command. For example:
+
+`onlineusers -full -maxplots=10`
+
+This will show the data visualization for the onlineUsers method, but it will add in the total number of users as a second line plot, and will only plot the 10 most recent data entries for both.
 
 ## "Current"
 Methods that provide current data. Placeholder name because I can't think of anything else.
