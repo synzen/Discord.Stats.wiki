@@ -11,4 +11,4 @@
 7. Put your bot token and change whatever else you need to in config.json.
 8. Start the bot with `node server.js` or `nodejs server.js`. 
 
-100% uptime is imperative for the most accurate statistics. Use a process manager to keep the process running in the background (make sure you run it via step 8 to resolve any issues *before* doing this):
+100% uptime is imperative for the most accurate statistics. Use a process manager to keep the process running in the background (make sure you run it via step 8 to resolve any issues *before* doing this)
