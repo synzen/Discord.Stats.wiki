@@ -1,3 +1,5 @@
+Methods are what I call the different types of information that gets represented.
+
 # "Current"
 Methods that provide current data. Placeholder name because I can't think of anything else.
 
