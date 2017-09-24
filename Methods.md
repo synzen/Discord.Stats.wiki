@@ -1,23 +1,23 @@
 Methods are what I call the different types of information that gets represented.
 
-# "Current"
+## "Current"
 Methods that provide current data. Placeholder name because I can't think of anything else.
 
-### game
+#### game
 Count members currently playing a game, organized by the most played game. Bot members are excluded.
 
 |Params|Value|Default|Description|
 |---|---|---|---|
 |full| | |Account for members not playing a game.|
 
-### roles
+#### roles
 Count members that has at least one custom role, organized it by the most used role. Bot members are excluded.
 
-# "Trackers"
+## "Trackers"
 
 Methods that track data over time.
 
-### totalUsers
+#### totalUsers
 
 Total number of members.
 
@@ -27,7 +27,7 @@ Total number of members.
 |excel|||Export as an excel workbook, with two spreadsheets labeled "Chart" and "Table".|
 
 
-### onlineUsers
+#### onlineUsers
 
 Number of online members.
 
@@ -37,7 +37,7 @@ Number of online members.
 |maxplots|Number|`30`|Only use the `maxplots` most recent data plots.|
 |excel|||Export as an excel workbook, with two spreadsheets labeled "Chart" and "Table".|
 
-### messageMinimum
+#### messageMinimum
 
 Number of members who have posted at least X number of messages.
 
@@ -46,7 +46,7 @@ Number of members who have posted at least X number of messages.
 |maxplots|Number|`30`|Only use the `maxplots` most recent data plots.|
 |excel|||Export as an excel workbook, with two spreadsheets labeled "Chart" and "Table".|
 
-### totalMessages
+#### totalMessages
 
 Total number of messages sent.
 
